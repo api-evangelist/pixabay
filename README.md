@@ -112,20 +112,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://pixabay.com/)
 - [Blog](https://pixabay.com/blog/)
+- [Security](https://bugcrowd.com/pixabay)
 - [GitHub](https://github.com/Pixabay)
 
 ## API Evangelist rating
 
-**Kin Score 12.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 13.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -150,6 +151,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
