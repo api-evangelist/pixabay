@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pixabay is a free stock images, videos, illustrations, vectors, and music platform. The Pixabay API offers a public REST API for searching and retrieving free media assets. Authentication is via API key obtained on free signup.
+Pixabay provides a vast collection of free stock media, including photos, illustrations, vectors, videos, music, and sound effects, contributed by a global community of creators. Its public REST API enables developers to search and retrieve these assets programmatically, supporting queries by keywords, categories, colors, orientation, and more. Access requires a free API key obtained through a simple registration process, and the service is offered under a permissive content license for both personal and commercial use.
 
 **Areas:** Stock Media · Image · Video · Illustrations · Free · Search
 
@@ -72,14 +72,38 @@ Pixabay is a free stock images, videos, illustrations, vectors, and music platfo
 
 Everything profiled for Pixabay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pixabay/](https://apis.io/providers/pixabay/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
 - [Pixabay Image API](https://apis.io/apis/pixabay/images/) — Search and retrieve royalty-free images, illustrations, and vectors. Filter by category, image type, orientation, color, and more. Returns image URLs at…
 - [Pixabay Video API](https://apis.io/apis/pixabay/videos/) — Search and retrieve royalty-free videos with multiple resolutions (large, medium, small, tiny) and dimensions metadata.
+- [Pixabay API](https://apis.io/apis/pixabay/pixabay-api/) — Pixabay API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiResponse](https://apis.io/schemas/pixabay/pixabay-get-api-response/)
+- [GetApiVideosResponse](https://apis.io/schemas/pixabay/pixabay-get-api-videos-response/)
+- [GetSubmissionsIdActivitiesResponse](https://apis.io/schemas/pixabay/pixabay-get-submissions-id-activities-response/)
+- [GetTeamsIdMembersResponse](https://apis.io/schemas/pixabay/pixabay-get-teams-id-members-response/)
+- [GetTeamsIdResponse](https://apis.io/schemas/pixabay/pixabay-get-teams-id-response/)
+- [PostAccessInvitationsResponse](https://apis.io/schemas/pixabay/pixabay-post-access-invitations-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pixabay Context](https://apis.io/jsonld/pixabay/pixabay-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Pixabay API Rules](https://apis.io/rules/pixabay/pixabay-rules/)
 
 #### Security (2)
 
@@ -111,6 +135,9 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://pixabay.com/)
+- [Documentation](https://docs.bugcrowd.com/)
+- [Getting started](https://docs.bugcrowd.com/customers/quick-start/customer-documentation-overview)
+- [Support](https://pixabay.com/service/faq/)
 - [Blog](https://pixabay.com/blog/)
 - [Security](https://bugcrowd.com/pixabay)
 - [GitHub](https://github.com/Pixabay)
